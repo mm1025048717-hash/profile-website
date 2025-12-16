@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="light">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>陈宣任 · 个人官网｜ChatUI</title>
+	<meta name="description" content="陈宣任｜战略操盘型资源整合者：AI产品经理（Agent/ChatBI/数据智能）。本页以ChatGPT风格展示一页纸档案与可检索对话。" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="assets/styles.css" />
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ff8a00'/%3E%3Ctext x='32' y='40' font-size='28' text-anchor='middle' fill='white'%3E陈%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+	<div class="app">
+		<div class="global-bg" aria-hidden="true"></div>
+		<aside class="sidebar" id="sidebar">
+			<div class="sidebar__header">
+				<button class="icon-btn" id="collapseBtn" aria-label="折叠侧栏">☰</button>
+				<div class="brand">
+					<div class="avatar">陈</div>
+					<div class="brand__meta">
+						<div class="brand__name">陈宣任</div>
+						<div class="brand__tag">战略操盘 × 资源整合</div>
+					</div>
+				</div>
+			</div>
+			<nav class="sidebar__nav" id="navList">
+				<!-- 动态填充模块导航 -->
+			</nav>
+			<div class="sidebar__footer">
+				<button class="pill-btn" id="themeToggle" aria-label="切换主题">深色</button>
+				<button class="pill-btn" id="exportBtn" aria-label="导出PDF">导出</button>
+			</div>
+		</aside>
+
+		<main class="main">
+			<header class="topbar">
+				<div class="topbar__title">个人档案 · ChatUI</div>
+				<nav class="topbar__nav">
+					<a class="link nav-link" href="#home">首页</a>
+					<a class="link nav-link" href="#product">产品</a>
+					<a class="link nav-link" href="#about">关于</a>
+					<a class="link nav-link" href="#showcase">作品</a>
+					<a class="link nav-link" href="#experience">经历</a>
+					<a class="link nav-link" href="#projects">项目</a>
+					<a class="link nav-link" href="#specs">参数</a>
+					<a class="link nav-link" href="#faq">FAQ</a>
+					<a class="link nav-link" href="#chat">对话</a>
+					<a class="link nav-link" href="#contact">联系</a>
+				</nav>
+				<div class="topbar__actions">
+					<a class="link" href="mailto:1025048717@qq.com">联系我</a>
+					<a class="link" href="tel:18384666818">拨打电话</a>
+				</div>
+			</header>
+
+			<!-- 主内容：官网各区块 + 对话 -->
+			<div class="content" id="content">
+				<section class="hero hero--dark section--vh snap" id="home">
+					<div class="hero-art" aria-hidden="true">
+						<i class="orb orb--lg"></i>
+						<i class="orb orb--md"></i>
+						<i class="orb orb--sm"></i>
+						<i class="ring ring--one"></i>
+						<i class="ring ring--two"></i>
+					</div>
+					<canvas id="heroCanvas" aria-hidden="true"></canvas>
+					<div class="hero__inner hero__inner--center">
+						<div class="display">CHEN XUANREN</div>
+						<div class="display-sub">THE PRODUCT MANAGER</div>
+						<p class="hero__subtitle">把我当成一款“产品”：即插即用，擅长把 AI 接进业务主干。</p>
+						<div class="hero__actions">
+							<a href="#product" class="btn btn--primary magnetic">了解产品</a>
+							<a href="#chat" class="btn btn--cta magnetic">立即对话</a>
+						</div>
+					</div>
+					<div class="scroll-ind" aria-hidden="true">SCROLL</div>
+				</section>
+
+				<!-- 产品化信息架构（以“人即产品”的方式描述） -->
+				<section class="section product" id="product">
+					<div class="section__head">
+						<h2>陈宣任 · 产品说明书</h2>
+						<p>一句话定位：战略操盘型资源整合者，擅长把 AI 变成军师，把结果钉死。</p>
+					</div>
+					<div class="prd">
+						<aside class="prd-toc" aria-label="说明书目录">
+							<nav>
+								<a href="#s1" class="toc-link is-active">1. 概述</a>
+								<a href="#s2" class="toc-link">2. 目标&成功标准</a>
+								<a href="#s3" class="toc-link">3. 范围（含不做）</a>
+								<a href="#s4" class="toc-link">4. 用户故事</a>
+								<a href="#s5" class="toc-link">5. 功能规格</a>
+								<a href="#s6" class="toc-link">6. 非功能&安全</a>
+								<a href="#s7" class="toc-link">7. 风险&缓解</a>
+								<a href="#s8" class="toc-link">8. 验收&里程碑</a>
+							</nav>
+							<div class="toc-foot">提示：支持锚点与检索。严肃但允许幽默。</div>
+						</aside>
+						<div class="prd-doc">
+							<section class="doc-block" id="s1">
+								<h3><span class="badge">1</span> 概述</h3>
+								<p>把“我”当成一款产品：即插即用，主要解决<strong>把 AI 接进业务主干</strong>这件事。目标人群：用人经理 / HR / 业务负责人。态度：<b>不堆证书，只交付可复用结果</b>。</p>
+								<ul class="doc-list">
+									<li>姓名：陈宣任｜25 岁｜现居上海</li>
+									<li>定位：战略操盘 × 资源整合 × 节奏驾控（AI+BI）</li>
+									<li>风格：蓝白极简，严肃里带点幽默；会议只讲结果与证据</li>
+								</ul>
+							</section>
+							<section class="doc-block" id="s2">
+								<h3><span class="badge">2</span> 目标 & 成功标准</h3>
+								<ul class="kv">
+									<li><span>30 天</span><b>出 demo</b>：跑通场景，能讲清 ROI 和边界</li>
+									<li><span>90 天</span><b>最小闭环</b>：口径/权限/审计/移动端一起落地</li>
+									<li><span>验收</span>用试点和里程碑说话，<b>看得到的钱</b>与指标</li>
+								</ul>
+							</section>
+							<section class="doc-block" id="s3">
+								<h3><span class="badge">3</span> 范围（含不做）</h3>
+								<p>做：Agentic BI/ChatBI、口径库与权限审计、RAG+函数协同、SQL 安全协作、移动端信息架构与模板。</p>
+								<p>不做：玄学 KPI、无 owner 的清单、<em>“一来就给全栈宇宙方案”</em>。</p>
+							</section>
+							<section class="doc-block" id="s4">
+								<h3><span class="badge">4</span> 用户故事</h3>
+								<ol>
+									<li>作为用人经理，我想 3 周看到可跑 demo，3 个月留下可复用 SOP。</li>
+									<li>作为数据同学，我想口径/权限/变更都有审计，出事能回溯且不甩锅。</li>
+									<li>作为老板，我只想要：<b>一页纸、三个数字、一条结论</b>。</li>
+								</ol>
+							</section>
+							<section class="doc-block" id="s5">
+								<h3><span class="badge">5</span> 功能规格（我的能力模组）</h3>
+								<ul class="doc-list">
+									<li>口径库：版本化/依赖/血缘；<code>diff</code> 与审计齐全</li>
+									<li>权限矩阵：角色×资源×操作；UAT→生产环境切换</li>
+									<li>Agent 协作：RAG + 函数调用 + 约束模板，安全可回溯</li>
+									<li>移动端：统一首页模板、组件库与 KPI 节奏，<b>上线即用</b></li>
+								</ul>
+							</section>
+							<section class="doc-block" id="s6">
+								<h3><span class="badge">6</span> 非功能 & 安全</h3>
+								<p>性能：一页纸秒开；可靠：会议 30 分钟出决策草案；安全：<b>谁改的、为什么改</b>都有记录，权限/数据能追责。</p>
+							</section>
+							<section class="doc-block" id="s7">
+								<h3><span class="badge">7</span> 风险 & 缓解</h3>
+								<ul class="doc-list">
+									<li>需求发散 → <b>一页纸 PRD</b> 钉住输出与验收指标</li>
+									<li>口径不统一 → 口径库 + 变更审计 + 双人评审</li>
+									<li>上线不稳 → 双环境 + 回滚脚本 + 演练</li>
+								</ul>
+							</section>
+							<section class="doc-block" id="s8">
+								<h3><span class="badge">8</span> 验收 & 里程碑</h3>
+								<ol>
+									<li>M1：demo 验收（可跑 + 文档 + 摘要一页纸）</li>
+									<li>M2：最小闭环上线（含移动端，指标达标）</li>
+									<li>M3：试点复盘，沉淀 SOP/模板 + 背书</li>
+								</ol>
+								<p class="small">注：幽默是润滑油，不是保护伞；所有文案<strong>可核验</strong>，欢迎对线。</p>
+							</section>
+						</div>
+					</div>
+				</section>
+
+				<section class="section about" id="about">
+					<div class="section__head">
+						<h2>关于我</h2>
+						<p>我把自己当作一款“产品”：可插即用，兼顾战略与落地。目标是把 AI 接进业务主干，三个月沉淀可复用模板与背书。</p>
+					</div>
+					<div class="grid grid--2">
+						<div class="card">
+							<h3>核心方向</h3>
+							<p>Agentic BI / ChatBI / 数据智能；指标口径库与权限/审计；自然语言到 SQL 的安全协作；移动端 BI 信息架构与模板沉淀。</p>
+						</div>
+					</div>
+				</section>
+
+				<section class="section specs" id="specs">
+					<div class="section__head">
+						<h2>规格参数</h2>
+						<p>真实、可核验的基本信息与“兼容性”。</p>
+					</div>
+					<div class="specs-wrap">
+						<div class="specs-col">
+							<table class="specs-table">
+								<tbody>
+									<tr><th>姓名</th><td>陈宣任</td></tr>
+									<tr><th>年龄</th><td>25 岁</td></tr>
+									<tr><th>所在地</th><td>上海·嘉定（办公：宝山区逸仙路1328号6号楼）</td></tr>
+								<tr><th>联系渠道</th><td><a class="link" href="#contact">见“联系我”</a></td></tr>
+									<tr><th>职位</th><td>AI 产品经理（AI+BI，兼测试）｜上海易问数据科技有限公司</td></tr>
+								</tbody>
+							</table>
+						</div>
+						<div class="specs-col">
+							<ul class="compat">
+								<li>Agentic BI / ChatBI / 数据智能</li>
+								<li>口径库与权限/审计 / SQL 安全协作</li>
+								<li>移动端 BI 信息架构 / 组件库沉淀</li>
+								<li>RAG + 函数调用协同 / 模型评估</li>
+								<li>UAT→生产发布流程 / 部署协同</li>
+							</ul>
+							<div class="specs-note">注：以上为真实经历与能力范围，细节可在对话中检索与核验。</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- Showcase：参考字节「我们的产品」卡片样式，含图片/视频 -->
+				<section class="section showcase" id="showcase">
+					<div class="section__head">
+						<h2>作品/展示</h2>
+						<p>精选作品与 Demo，包含图片与短视频预览。点击卡片查看详情。</p>
+					</div>
+					<div class="media-tabs" id="mediaTabs">
+						<button class="media-tab is-active" data-filter="all">全部</button>
+						<button class="media-tab" data-filter="视频">视频</button>
+						<button class="media-tab" data-filter="图片">图片</button>
+						<button class="media-tab" data-filter="AI/BI">AI/BI</button>
+						<button class="media-tab" data-filter="移动端">移动端</button>
+					</div>
+					<div class="media-grid" id="mediaGrid">
+						<article class="media-card js-open" data-title="一页纸自我介绍 · 视频" data-meta="个人品牌" data-content="一页纸自我介绍，浓缩定位/经历/能力与联系方式，适合快速了解。" data-tags="视频,个人品牌">
+							<div class="media-card__cover">
+								<video class="media-video" muted playsinline preload="metadata" poster="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200&auto=format&fit=crop&q=60">
+									<source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+								</video>
+								<span class="media-badge">视频</span>
+								<div class="media-card__hover"><span class="media-cta">查看详情 →</span></div>
+							</div>
+							<div class="media-card__body">
+								<h3 class="media-title">一页纸自我介绍</h3>
+								<p class="media-desc">60 秒看清定位与优势，适合投递/面试前快速浏览。</p>
+							</div>
+						</article>
+
+						<article class="media-card js-open" data-title="Agentic BI Demo（节选）" data-meta="Demo" data-content="口径库/函数调用/SQL/安全；RAG 与函数协同；三个月闭环。" data-tags="图片,AI/BI">
+							<div class="media-card__cover">
+								<img src="https://images.unsplash.com/photo-1551281044-8d8d0d8f9d69?w=1200&auto=format&fit=crop&q=60" alt="Agentic BI Demo"/>
+								<span class="media-badge">图片</span>
+								<div class="media-card__hover"><span class="media-cta">查看详情 →</span></div>
+							</div>
+							<div class="media-card__body">
+								<h3 class="media-title">Agentic BI Demo</h3>
+								<p class="media-desc">端到端 Demo：对话生成 SQL、口径校验、安全约束。</p>
+							</div>
+						</article>
+
+						<article class="media-card js-open" data-title="ChatBI 移动端预览" data-meta="移动端" data-content="统一信息架构与样式，沉淀行业模板。" data-tags="图片,移动端,AI/BI">
+							<div class="media-card__cover">
+								<img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=1200&auto=format&fit=crop&q=60" alt="ChatBI Mobile"/>
+								<span class="media-badge">图片</span>
+								<div class="media-card__hover"><span class="media-cta">查看详情 →</span></div>
+							</div>
+							<div class="media-card__body">
+								<h3 class="media-title">ChatBI 移动端</h3>
+								<p class="media-desc">首页模板、统一口径与权限审计、收藏订阅与播报。</p>
+							</div>
+						</article>
+
+						<article class="media-card js-open" data-title="个人音乐/创作片段" data-meta="兴趣" data-content="原创说唱/器乐演奏片段，展现表达与节奏感。" data-tags="视频,兴趣">
+							<div class="media-card__cover">
+								<video class="media-video" muted playsinline preload="metadata" poster="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=1200&auto=format&fit=crop&q=60">
+									<source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm" />
+								</video>
+								<span class="media-badge">视频</span>
+								<div class="media-card__hover"><span class="media-cta">查看详情 →</span></div>
+							</div>
+							<div class="media-card__body">
+								<h3 class="media-title">创作片段</h3>
+								<p class="media-desc">表达与节奏感，是产品叙事与 Demo 的加分项。</p>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<!-- WHY/Canvas/Formats（Lovart式左右分栏内容块） -->
+				<section class="section feature" id="why">
+					<div class="feature__grid">
+						<div class="feature__media">
+							<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&auto=format&fit=crop&q=60" alt="why"/>
+						</div>
+						<div class="feature__body">
+							<h3 class="feature__title">为什么选择我</h3>
+							<p>端到端推动 Agentic BI/ChatBI，从口径库、权限/审计、安全到移动端信息架构，三个月跑通闭环并沉淀模板。</p>
+							<a href="#chat" class="btn btn--cta">开始沟通</a>
+						</div>
+					</div>
+				</section>
+
+				<section class="section feature feature--alt" id="canvas">
+					<div class="feature__grid">
+						<div class="feature__body">
+							<h3 class="feature__title">与我共创 · 一张画布</h3>
+							<p>用对话确定方向、标注重点、拉齐口径，我把复杂度藏到后台流程与组件库中，交付“可演示、可复制”。</p>
+							<a href="#projects" class="btn btn--primary">看样例</a>
+						</div>
+						<div class="feature__media">
+							<img src="https://images.unsplash.com/photo-1521337581144-bc1df4f0bfdf?w=1200&auto=format&fit=crop&q=60" alt="co-create"/>
+						</div>
+					</div>
+				</section>
+
+				<section class="section feature" id="formats">
+					<div class="feature__grid">
+						<div class="feature__media">
+							<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&auto=format&fit=crop&q=60" alt="formats"/>
+						</div>
+						<div class="feature__body">
+							<h3 class="feature__title">多格式一处完成</h3>
+							<p>产品文案、Demo 视频、移动端原子组件与 BI 模板，同步迭代，确保“一个来源，多处输出”。</p>
+							<a href="#showcase" class="btn btn--ghost">浏览作品</a>
+						</div>
+					</div>
+				</section>
+
+				<!-- Testimonials 简易走马灯 -->
+				<section class="section testimonials" id="love">
+					<div class="section__head">
+						<h2>来自合作方的评价</h2>
+						<p>节选真实反馈：方法清晰、落地高效、沟通顺滑。</p>
+					</div>
+					<div class="ts-wrap">
+						<button class="ts-nav ts-prev" aria-label="上一条">←</button>
+						<div class="ts-scroll" id="tsScroll">
+							<article class="ts-card"><p>“把AI接进业务主干，三周拿出可跑 Demo，三个月沉淀模板。”</p><div class="ts-meta">某数据智能负责人</div></article>
+							<article class="ts-card"><p>“移动端BI首页统一规范，KPI与交互节奏清晰，上线即用。”</p><div class="ts-meta">零售行业客户</div></article>
+							<article class="ts-card"><p>“强表达、强组织，能拉齐多方口径，交付稳定。”</p><div class="ts-meta">合作PM</div></article>
+						</div>
+						<button class="ts-nav ts-next" aria-label="下一条">→</button>
+					</div>
+				</section>
+
+				<!-- Pricing 卡片（参考Lovart风格） -->
+				<section class="section pricing" id="pricing">
+					<div class="section__head">
+						<h2>服务与合作方式</h2>
+						<p>按里程碑结算或按月驻场，可开票。</p>
+					</div>
+					<div class="price-grid">
+						<article class="price-card">
+							<h3 class="price-name">顾问速配</h3>
+							<div class="price-num">￥5k+</div>
+							<ul class="price-list"><li>一页纸诊断与方向</li><li>口径/权限清单</li><li>30天落地建议</li></ul>
+							<a href="#contact" class="btn btn--ghost">联系沟通</a>
+						</article>
+						<article class="price-card">
+							<h3 class="price-name">项目共创</h3>
+							<div class="price-num">￥2w+</div>
+							<ul class="price-list"><li>Agentic BI 最小闭环</li><li>移动端首页模板</li><li>Demo+文档</li></ul>
+							<a href="#contact" class="btn btn--cta">立即洽谈</a>
+						</article>
+						<article class="price-card">
+							<h3 class="price-name">驻场/顾问</h3>
+							<div class="price-num">面议</div>
+							<ul class="price-list"><li>按月驻场</li><li>联合招投标</li><li>保密协议</li></ul>
+							<a href="#contact" class="btn btn--ghost">获取报价</a>
+						</article>
+					</div>
+				</section>
+
+				<section class="section faq" id="faq">
+					<div class="section__head">
+						<h2>FAQ（严肃的事实 + 幽默的表达）</h2>
+						<p>信息严格真实；幽默只是表达方式，不改变事实本身。</p>
+					</div>
+					<div class="faq-list" id="faqList">
+						<article class="faq-item">
+							<h4 class="faq-q">为什么你能把 AI 接进业务主干？</h4>
+							<p class="faq-a">因为我把“口径库-权限-执行”这条线打穿了：从 RAG/函数/SQL 到移动端信息架构，三个月沉淀可复用模板。</p>
+						</article>
+						<article class="faq-item">
+							<h4 class="faq-q">能否驻场？对保密有何态度？</h4>
+							<p class="faq-a">可按月驻场，支持签署保密协议（NDA）。所有数据接入遵循权限与审计流程。</p>
+						</article>
+						<article class="faq-item">
+							<h4 class="faq-q">风格幽默会不会“飘”？</h4>
+							<p class="faq-a">不会。幽默只负责把复杂说清楚，事实必须能落地、可验证、可背书。</p>
+						</article>
+					</div>
+				</section>
+
+				<!-- 页面底部号召 -->
+				<section class="section bottom-cta" id="cta">
+					<div class="hero__inner hero__inner--center">
+						<div class="display">DESIGN SMARTER. DESIGN FASTER.</div>
+						<p class="hero__subtitle">把想法交给我，用AI把结果钉死。</p>
+						<a class="btn btn--cta" href="#chat">立即对话</a>
+					</div>
+				</section>
+
+				<section class="section experience" id="experience">
+					<div class="section__head">
+						<h2>经历</h2>
+						<p>上海易问数据科技有限公司（“亿问”）等，覆盖 AIGC、内容、军旅背景，强调“战略+落地”双核。</p>
+					</div>
+					<ul class="timeline">
+						<li class="timeline__item">
+							<strong>AI 产品经理（AI+BI，兼测试）</strong>
+							<span>2025.01—至今｜上海易问数据科技有限公司</span>
+						</li>
+						<li class="timeline__item">
+							<strong>AIGC 实习生</strong>
+							<span>2024.11—2024.12｜FANSAI</span>
+						</li>
+						<li class="timeline__item">
+							<strong>AIGC 创意内容经理助理</strong>
+							<span>2024.05—2024.11｜云阙智能</span>
+						</li>
+					</ul>
+				</section>
+
+				<section class="section projects" id="projects">
+					<div class="section__head">
+						<h2>项目</h2>
+						<p>精选 3 个代表性项目。点击卡片可查看详情。</p>
+					</div>
+					<div class="grid grid--3">
+						<article class="card js-open" data-title="ChatBI 移动端优化" data-meta="进行中" data-content="标杆“超级店铺”；双路径查询（自然语言→SQL 与按钮式菜单）；口径库与血缘；收藏订阅播报；统一组件库与KPI。">
+							<h3>ChatBI 移动端优化</h3>
+							<p>移动端首页模板、统一口径与权限审计、收藏订阅与播报。</p>
+						</article>
+						<article class="card js-open" data-title="雅戈尔 BI 移动端首页" data-meta="模板" data-content="统一时间筛选；顶部销售区；两区块主内容；Icon 风格；四页一致；一级菜单 2–3 个。">
+							<h3>雅戈尔 BI 移动端首页</h3>
+							<p>统一信息架构与样式，沉淀行业模板。</p>
+						</article>
+						<article class="card js-open" data-title="Agentic BI Demo" data-meta="Demo" data-content="口径库/函数调用/SQL/安全；RAG 与函数协同；三个月闭环。">
+							<h3>Agentic BI Demo</h3>
+							<p>端到端 Demo，三个月定义胜负并融入流程。</p>
+						</article>
+					</div>
+				</section>
+
+				<section class="section contact" id="contact">
+					<div class="section__head">
+						<h2>联系我</h2>
+						<p>优先邮箱与微信，或直接开始与我对话。</p>
+					</div>
+					<div class="grid grid--3">
+						<div class="card">
+							<h3>邮箱</h3>
+							<p>1025048717@qq.com<br/>mm1025048717@gmail.com</p>
+						</div>
+						<div class="card">
+							<h3>电话/微信</h3>
+							<p>183-8466-6818 / 18384666818</p>
+						</div>
+						<div class="card">
+							<h3>立即对话</h3>
+							<p><a class="btn btn--primary" href="#chat">打开对话</a></p>
+						</div>
+					</div>
+				</section>
+
+				<section class="chat" id="chat">
+				<!-- 对话消息由脚本渲染 -->
+				<div class="message message--assistant">
+					<div class="message__avatar">🤖</div>
+					<div class="message__content">
+						<div class="message__title">欢迎</div>
+						<p>这里以 ChatGPT 风格展示我的完整个人档案。你可以在下方输入关键词，快速检索我在 AI × BI、项目与能力方面的要点。</p>
+					</div>
+				</div>
+				</section>
+			</div>
+
+			<!-- 预设问题快捷区 -->
+			<section class="presets" id="presetList"></section>
+
+			<footer class="composer">
+				<form id="composerForm" autocomplete="off">
+					<div class="composer__inner">
+						<button class="composer__addon" type="button" id="presetBtn" aria-label="打开预设问题">＋</button>
+						<input id="composerInput" class="composer__input" type="text" placeholder="问我：例如 输入“工作经历 / Agentic BI / 移动端BI / 30-60-90”" />
+						<button class="composer__send" type="submit" aria-label="发送">发送</button>
+						<!-- 预设问题下拉菜单 -->
+						<div class="preset-menu" id="presetMenu" aria-hidden="true"></div>
+					</div>
+				</form>
+				<div class="composer__hint">提示：点击左侧模块可直接跳转 · 支持关键词检索</div>
+			</footer>
+		</main>
+	</div>
+
+	<!-- 弹窗（Modal）用于快速展示模块内容给HR） -->
+	<div class="modal" id="modal" aria-hidden="true">
+		<div class="modal__backdrop" id="modalBackdrop"></div>
+		<div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+			<button class="modal__close" id="modalClose" aria-label="关闭">✕</button>
+			<div class="modal__body">
+				<h3 class="modal__title" id="modalTitle"></h3>
+				<div class="modal__meta" id="modalMeta"></div>
+				<pre class="modal__content" id="modalContent"></pre>
+			</div>
+		</div>
+	</div>
+
+	<script src="assets/app.js"></script>
+</body>
+</html>
+
+

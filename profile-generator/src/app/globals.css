@@ -1,0 +1,194 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+}
+
+:root {
+  /* 基础：纯净白底 */
+  --background: oklch(0.99 0 0);
+  --foreground: oklch(0.13 0.02 260);
+
+  /* 主色：深邃蓝 (Royal Blue) */
+  --primary: oklch(0.45 0.24 265);
+  --primary-foreground: oklch(1 0 0);
+
+  /* 次色：极淡蓝灰 (Mist) */
+  --secondary: oklch(0.97 0.01 260);
+  --secondary-foreground: oklch(0.30 0.05 260);
+
+  /* 强调：亮蓝 (Electric Blue) - 用于激活态/光晕 */
+  --accent: oklch(0.94 0.03 260);
+  --accent-foreground: oklch(0.20 0.05 260);
+
+  /* 卡片：纯白 + 微弱蓝调阴影 */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.13 0.02 260);
+
+  /* 边框：极细微的蓝灰 */
+  --border: oklch(0.94 0.01 260);
+  --input: oklch(0.94 0.01 260);
+  
+  /* 文本：灰度分层 */
+  --muted: oklch(0.97 0.01 260);
+  --muted-foreground: oklch(0.55 0.03 260);
+
+  --ring: oklch(0.45 0.24 265);
+  --radius: 0.75rem;
+
+  /* 字体变量 */
+  --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-jetbrains: 'JetBrains Mono', monospace;
+}
+
+.dark {
+  /* 深色模式：深蓝黑 (Midnight) */
+  --background: oklch(0.10 0.03 260);
+  --foreground: oklch(0.98 0.01 260);
+
+  --primary: oklch(0.60 0.20 265);
+  --primary-foreground: oklch(0.10 0.03 260);
+
+  --secondary: oklch(0.15 0.04 260);
+  --secondary-foreground: oklch(0.90 0.02 260);
+
+  --accent: oklch(0.18 0.04 260);
+  --accent-foreground: oklch(0.90 0.02 260);
+
+  --card: oklch(0.12 0.03 260);
+  --card-foreground: oklch(0.98 0.01 260);
+
+  --border: oklch(0.20 0.04 260);
+  --input: oklch(0.20 0.04 260);
+  
+  --muted: oklch(0.15 0.04 260);
+  --muted-foreground: oklch(0.65 0.04 260);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-inter);
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer utilities {
+  /* 玻璃态 - 高端质感核心 */
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-sm;
+  }
+  
+  .dark .glass {
+    @apply bg-black/60 border-white/10;
+  }
+  
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-black/[0.03] shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+  }
+  
+  .dark .glass-card {
+    @apply bg-white/[0.02] border-white/[0.05];
+  }
+
+  /* 渐变文字 - 蓝调 */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-[#4F46E5] to-[#0EA5E9];
+  }
+
+  /* 微光效果 */
+  .shimmer {
+    @apply relative overflow-hidden;
+  }
+  
+  .shimmer::before {
+    content: '';
+    @apply absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/60 to-transparent;
+    animation: shimmer 2s infinite;
+  }
+}
+
+/* 动画定义 */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.05); }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-breathe {
+  animation: breathe 4s ease-in-out infinite;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(0.5 0 0 / 0.1);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.5 0 0 / 0.2);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: oklch(1 0 0 / 0.1);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: oklch(1 0 0 / 0.2);
+}
